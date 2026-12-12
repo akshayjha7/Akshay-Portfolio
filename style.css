@@ -325,3 +325,127 @@ footer a:hover{
     }
 
 }
+
+body.light-mode {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode header,
+body.light-mode footer {
+    background-color: #cbd5e1;
+}
+
+#theme-btn {
+    background: transparent;
+    color: yellow;
+    border: 1px solid yellow;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+}
+
+
+body.light-mode {
+    background-color: #e8e6df;
+    color: #30343b;
+}
+
+body.light-mode header,
+body.light-mode footer {
+    background-color: #d2d0c7;
+}
+
+body.light-mode a {
+    color: #806b32;
+}
+
+body.light-mode a:hover {
+    color: #527b78;
+}
+
+body.light-mode #theme-btn {
+    color: #806b32;
+    border-color: #806b32;
+}
+
+body.light-mode #about {
+    background-color: #c9d2d0;
+    border-color: #91a58c;
+}
+
+body.light-mode #education th {
+    background-color: #d8c6c2;
+    color: #57413e;
+}
+
+body.light-mode #education td {
+    background-color: #e1e2dc;
+    color: #30343b;
+}
+
+body.light-mode #skills {
+    border-color: #aaa3b5;
+}
+
+body.light-mode #projects {
+    background-color: #d0d8d2;
+    border-color: #91a58c;
+}
+
+body.light-mode #projects h2 {
+    background-color: #c2cbc5;
+}
+
+body.light-mode #contact {
+    background-color: #c5d5d1;
+}
+
+body.light-mode #contact form {
+    background-color: #deded7;
+}
+
+body.light-mode #home a {
+    background-color: #d2d0c7;
+    color: #57413e;
+}
+
+body.light-mode #home a:hover {
+    background-color: #527b78;
+    color: white;
+}
+
+body.light-mode #contact button:hover {
+    background-color: #527b78;
+    color: white;
+}
+
+body.light-mode #menu-btn span {
+    background-color: #30343b;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}
