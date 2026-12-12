@@ -284,3 +284,44 @@ footer a:hover{
     color: aliceblue;
     background-color: darkblue;
 }
+
+#menu-btn{
+    /* display: none; */
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    padding: 5px;
+
+}
+#menu-btn span{
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    #menu-btn {
+        display: flex;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 15px;
+    }
+    nav ul.active {
+    display: flex;
+    }
+
+}
